@@ -1,0 +1,9 @@
+{
+  "name": "cubicle",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local coordination app for designer and design-lead agents working through Figma tasks.",
+  "scripts": {
+    "dev": "node app/server.js"
+  }
+}

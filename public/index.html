@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cubicle</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="eyebrow">Cubicle</p>
+        <h1>Design review loop for two Figma agents.</h1>
+        <p class="lede">Queue tasks, route work through the design lead, watch each revision cycle, and stop the loop whenever you need to interrupt.</p>
+        <div id="agent-strip" class="agent-strip" aria-label="Agent status"></div>
+      </section>
+
+      <section class="shell">
+        <aside class="panel panel--queue">
+          <div class="panel__head">
+            <p class="section-kicker">Queue</p>
+            <h2 id="queue-count">0 tasks</h2>
+          </div>
+          <form id="task-form" class="task-form">
+            <label>
+              <span>Title</span>
+              <input name="title" maxlength="120" required />
+            </label>
+            <label>
+              <span>Figma Link</span>
+              <input name="figmaUrl" type="url" placeholder="https://www.figma.com/file/..." required />
+            </label>
+            <label>
+              <span>Description</span>
+              <textarea name="description" rows="4" required></textarea>
+            </label>
+            <label>
+              <span>Priority</span>
+              <select name="priority">
+                <option value="high">High</option>
+                <option value="medium" selected>Medium</option>
+                <option value="low">Low</option>
+              </select>
+            </label>
+            <button type="submit">Create Task</button>
+          </form>
+          <div id="task-list" class="task-list"></div>
+        </aside>
+
+        <section class="panel panel--detail">
+          <div id="task-detail"></div>
+        </section>
+      </section>
+    </main>
+
+    <template id="task-item-template">
+      <button class="task-item" type="button">
+        <div class="task-item__meta">
+          <span class="task-item__priority"></span>
+          <span class="task-item__status"></span>
+        </div>
+        <h3></h3>
+        <p class="task-item__description"></p>
+      </button>
+    </template>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

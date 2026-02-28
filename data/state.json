@@ -1,0 +1,90 @@
+{
+  "agents": [
+    {
+      "id": "design-lead",
+      "name": "Design Lead",
+      "role": "reviewer",
+      "status": "reviewing"
+    },
+    {
+      "id": "designer",
+      "name": "Hands-on Designer",
+      "role": "executor",
+      "status": "working"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_001",
+      "title": "Clean marketing hero structure",
+      "description": "Reduce wrapper frames, normalize auto layout, and tighten spacing rhythm in the hero section.",
+      "figmaUrl": "https://www.figma.com/file/example/marketing-hero",
+      "status": "revision_requested",
+      "priority": "high",
+      "activeTurn": "designer",
+      "stopRequested": false,
+      "currentIteration": 2,
+      "createdAt": "2026-02-28T18:00:00Z",
+      "acceptanceCriteria": [
+        "One structural parent for the hero copy group",
+        "Consistent vertical spacing using one gap system",
+        "Primary CTA aligned to the copy container and sized consistently"
+      ]
+    },
+    {
+      "id": "task_002",
+      "title": "Refine pricing comparison cards",
+      "description": "Make the pricing plans easier to scan and reduce decision friction.",
+      "figmaUrl": "https://www.figma.com/file/example/pricing",
+      "status": "queued",
+      "priority": "medium",
+      "activeTurn": "design-lead",
+      "stopRequested": false,
+      "currentIteration": 0,
+      "createdAt": "2026-02-28T18:30:00Z",
+      "acceptanceCriteria": []
+    }
+  ],
+  "events": [
+    {
+      "id": "event_001",
+      "taskId": "task_001",
+      "actor": "user",
+      "type": "task_created",
+      "summary": "Requested cleanup of the marketing hero structure.",
+      "details": "Focus on structure quality first, not visual redesign.",
+      "figmaUrl": "https://www.figma.com/file/example/marketing-hero",
+      "createdAt": "2026-02-28T18:00:00Z"
+    },
+    {
+      "id": "event_002",
+      "taskId": "task_001",
+      "actor": "design-lead",
+      "type": "brief",
+      "summary": "Defined acceptance criteria for the hero cleanup.",
+      "details": "Lead asked for one copy container, explicit spacing logic, and cleaner CTA alignment.",
+      "figmaUrl": "https://www.figma.com/file/example/marketing-hero?node-id=12%3A44",
+      "createdAt": "2026-02-28T18:05:00Z"
+    },
+    {
+      "id": "event_003",
+      "taskId": "task_001",
+      "actor": "designer",
+      "type": "submission",
+      "summary": "Submitted pass 1 with reduced wrappers and updated auto layout.",
+      "details": "Hero content now sits in a single vertical frame. CTA was resized but spacing still needs work.",
+      "figmaUrl": "https://www.figma.com/file/example/marketing-hero?node-id=14%3A9",
+      "createdAt": "2026-02-28T18:18:00Z"
+    },
+    {
+      "id": "event_004",
+      "taskId": "task_001",
+      "actor": "design-lead",
+      "type": "revision_requested",
+      "summary": "Requested another pass on spacing and CTA alignment.",
+      "details": "Hierarchy improved, but the CTA is still visually detached from the copy block and spacing increments are inconsistent.",
+      "figmaUrl": "https://www.figma.com/file/example/marketing-hero?node-id=14%3A9",
+      "createdAt": "2026-02-28T18:22:00Z"
+    }
+  ]
+}
